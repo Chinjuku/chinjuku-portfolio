@@ -20,7 +20,7 @@ export interface CurrentlyBuilding {
 }
 
 export const CURRENTLY_BUILDING: CurrentlyBuilding = {
-  updated: "Nov 2026",
+  updated: "Dec 2026",
   items: [
     {
       slug: "beatdrop",
@@ -34,15 +34,15 @@ export const CURRENTLY_BUILDING: CurrentlyBuilding = {
       embeddable: true,
     },
     {
-      slug: "sheet2web",
-      name: "Sheet2Web",
-      url: "https://sheet-portfolio-tracker.vercel.app",
+      slug: "subbricks",
+      name: "SubBricks",
+      // desktop app + Chrome extension, not deployed on the web: link to the repo
+      url: "https://github.com/Chinjuku/SubBrick",
       status: "in-progress",
-      summary: "Google Sheets sync and multi-market portfolio tracker.",
-      workingOn: "Transaction receipts and safer two-way Sheets sync",
-      stack: ["Next.js", "TypeScript", "Supabase", "Lucent DS"],
-      // login-only app (X-Frame-Options: DENY): screenshots from a test account, email masked
-      shots: ["dashboard", "portfolios", "allocation", "dividends"].map((s) => `/projects/sheet2web/${s}.png`),
+      summary: "Learn English words from subtitles, review them, build a pixel house.",
+      workingOn: "Chrome extension for Netflix, Disney+ and HBO Max subtitles",
+      stack: ["React", "Vite", "Electron", "Chrome Extension"],
+      shots: ["clip-stage", "home", "ext-youtube-word-popup", "review"].map((s) => `/projects/subbricks/${s}.jpg`),
       embeddable: false,
     },
   ],

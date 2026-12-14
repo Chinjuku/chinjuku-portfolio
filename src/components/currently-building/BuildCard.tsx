@@ -18,6 +18,7 @@ export const BuildCard: React.FC<{ item: BuildingItem }> = ({ item }) => {
   const [live, setLive] = useState(false);
   const [paused, setPaused] = useState(false);
   const status = STATUS[item.status];
+  const isRepo = new URL(item.url).host === "github.com";
 
   return (
     <article
@@ -78,7 +79,7 @@ export const BuildCard: React.FC<{ item: BuildingItem }> = ({ item }) => {
           </>
         )}
         <a href={item.url} target="_blank" rel="noopener noreferrer" className={btn}>
-          Open site <ArrowUpRight className="h-3.5 w-3.5" />
+          {isRepo ? "View on GitHub" : "Open site"} <ArrowUpRight className="h-3.5 w-3.5" />
         </a>
         <Link to={`/projects/${item.slug}`} className={btn}>
           Case study <ArrowRight className="h-3.5 w-3.5" />
