@@ -504,6 +504,45 @@ export const all_projects: Project[] = [
     ],
     finished_date: "2026-11-15",
   },
+  {
+    id: 24,
+    slug: "subbricks",
+    title: "SubBricks",
+    description:
+      "Learn English vocabulary from the videos you already watch: tap words in YouTube, Netflix, Disney+ and HBO Max subtitles, review them in 1/3/7-day Leitner boxes, and turn every word you really know into a brick for a pixel house. Ships as a desktop app plus a Chrome extension; all data stays on your own computer.",
+    role: "Fullstack Dev",
+    overview: [
+      "SubBricks is a Thai-language vocabulary app that turns subtitles into flashcards. Paste a YouTube link, tap any word to see its meaning in context, then review saved cards in three spaced-repetition boxes.",
+      "It runs locally instead of on the web: a desktop app (Electron, Mac and Windows) serves the app from a small Node server, and a Chrome extension makes subtitles on YouTube and streaming sites clickable word by word. Meanings come from Chrome's on-device Translator API, or from Claude or Gemini when an API key is added.",
+    ],
+    highlights: [
+      "Clickable subtitles with a Thai translation line, sentence loop, slow playback and shadowing",
+      "Chrome extension for YouTube, Netflix, Disney+ and HBO Max",
+      "Vocabulary level test that underlines only the words you probably don't know yet",
+      "Leitner review boxes (1/3/7 days) with US and UK audio, daily quests and streaks",
+      "Mastered cards become bricks for a pixel house, with four blueprints",
+      "Local-first: no account, backup and Anki export",
+    ],
+    tech: ["React", "Vite", "Electron", "Chrome Extension", "Node.js", "Claude API", "Gemini API"],
+    color: "from-amber-400 to-red-600",
+    repos: "https://github.com/Chinjuku/SubBrick",
+    // desktop app, no web deploy
+    web_url: "",
+    image: "/projects/subbricks/clip-stage.jpg",
+    // desktop app captures plus the Chrome extension on YouTube (1440 wide)
+    gallery: [
+      { src: "/projects/subbricks/clip-stage.jpg", device: "desktop", caption: "Clip view: subtitles, Thai line and hard words" },
+      { src: "/projects/subbricks/home.jpg", device: "desktop", caption: "Home: daily quest and pixel house" },
+      { src: "/projects/subbricks/review.jpg", device: "desktop", caption: "Review card" },
+      { src: "/projects/subbricks/review-back.jpg", device: "desktop", caption: "Review card: meaning and example" },
+      { src: "/projects/subbricks/level-test.jpg", device: "desktop", caption: "Vocabulary level test" },
+      { src: "/projects/subbricks/cards.jpg", device: "desktop", caption: "Manage cards" },
+      { src: "/projects/subbricks/ext-youtube-word-popup.jpg", device: "desktop", caption: "Extension: tap a word on YouTube" },
+      { src: "/projects/subbricks/ext-youtube-subtitles.jpg", device: "desktop", caption: "Extension: clickable subtitles with Thai line" },
+      { src: "/projects/subbricks/ext-popup.jpg", device: "desktop", caption: "Extension popup" },
+    ],
+    finished_date: "2026-12-14",
+  },
 ];
 
 export const projects: Project[] = all_projects.filter(
